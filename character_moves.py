@@ -14,10 +14,17 @@ def move_triangle():
     pass
 
 def move_circle():
-    clear_canvas_now()
-    grass.draw_now(400,30)
-    boy.draw_now(400,90)
-    delay(0.1)
+    r = 200
+    for i in range(270,630, 5):
+        x = r * math.cos(math.radians(i)) + 400
+        y = r * math.sin(math.radians(i)) + 290
+
+
+
+        clear_canvas_now()
+        grass.draw_now(400,30)
+        boy.draw_now(x,y)
+        delay(0.1)
 
     pass
 
@@ -27,7 +34,7 @@ while True:
    move_ractangle()
    move_triangle()
    move_circle()
-
+   break
 
 
 close_canvas()
