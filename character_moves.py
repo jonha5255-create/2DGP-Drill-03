@@ -86,6 +86,4 @@ while True:
     move_triangle()
     move_circle()
 
-
-
 close_canvas()
