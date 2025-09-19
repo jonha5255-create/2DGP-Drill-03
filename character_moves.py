@@ -9,24 +9,24 @@ boy= load_image('character.png')
 
 
 def move_top():
-    for x in range(0,780,10):
+    for x in range(0,780,20):
         draw_drawing(x, 560)
     pass
 
 def move_bottom():
-    for x in range(0,780,10):
+    for x in range(0,760,20):
         draw_drawing(780 - x, 90)
     pass
 
 def move_left():
-    for y in range(90,560,10):
-        draw_drawing(0,y)
+    for y in range(90,560,20):
+        draw_drawing(20,y)
     pass
 
 
 def move_right():
-    for y in range(0,560,10):
-        draw_drawing(780, 560 - (y +90))
+    for y in range(0,470,20):
+        draw_drawing(780, 560 - y)
     pass
 
 
@@ -39,19 +39,19 @@ def move_rectangle():
 
 
 def move__r1():
-    for x in range(200,600, 10):
+    for x in range(200,600, 20):
         draw_drawing(x, 90)
     pass
 
 
 def move__r2():
-    for y in range(0, 200, 10):
+    for y in range(0, 200, 20):
         draw_drawing(600 - y, 90 + (y*1.5))
     pass
 
 
 def move__r3():
-    for y in range(0,200, 10):
+    for y in range(0,200, 20):
         draw_drawing(400 - y, 380 - (y * 1.5))
     pass
 
@@ -64,7 +64,7 @@ def move_triangle():
 
 def move_circle():
     r = 200
-    for i in range(270,630, 5):
+    for i in range(270,630, 20):
         x = r * math.cos(math.radians(i)) + 400
         y = r * math.sin(math.radians(i)) + 290
 
@@ -82,9 +82,9 @@ def draw_drawing(x: float, y: float):
 
 # fill here
 while True:
+    move_rectangle()
     move_triangle()
-   # move_rectangle()
-   # move_circle()
+    move_circle()
 
 
 
