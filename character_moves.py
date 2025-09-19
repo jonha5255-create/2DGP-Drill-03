@@ -15,7 +15,8 @@ def move_triangle():
 
 def move_circle():
     clear_canvas_now()
-    boy.draw_now(400,30)
+    grass.draw_now(400,30)
+    boy.draw_now(400,90)
     delay(0.1)
 
     pass
