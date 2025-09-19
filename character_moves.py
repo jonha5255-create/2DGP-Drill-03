@@ -1,12 +1,30 @@
 from pico2d import *
+import math
 
 open_canvas()
 
 grass = load_image('grass.png')
 boy= load_image('character.png')
 
-def move_ractangle():
+def move_top():
+    pass
 
+def move_bottom():
+    pass
+
+def move_left():
+    pass
+
+
+def move_right():
+    pass
+
+
+def move_rectangle():
+    move_top()
+    move_right()
+    move_bottom()
+    move_left()
     pass
 
 def move_triangle():
@@ -31,7 +49,7 @@ def move_circle():
 
 # fill here
 while True:
-   move_ractangle()
+   move_rectangle()
    move_triangle()
    move_circle()
    break
