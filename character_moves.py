@@ -9,18 +9,24 @@ boy= load_image('character.png')
 
 
 def move_top():
-    for x in range(0,800,5):
-        clear_canvas_now()
+    for x in range(0,780,10):
+        draw_drawing(x, 560)
     pass
 
 def move_bottom():
+    for x in range(0,780,10):
+        draw_drawing(780 - x, 90)
     pass
 
 def move_left():
+    for y in range(90,560,10):
+        draw_drawing(0,y)
     pass
 
 
 def move_right():
+    for y in range(0,560,10):
+        draw_drawing(780, 560 - y +90)
     pass
 
 
